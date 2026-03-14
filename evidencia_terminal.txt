@@ -1,0 +1,71 @@
+[CREATE] Inserindo 3 quizzes com ORM
+- Criado quiz id=1511, titulo='ORM - Python Básico (20260314061304)'
+- Criado quiz id=1512, titulo='ORM - Banco de Dados (20260314061304)'
+- Criado quiz id=1513, titulo='ORM - Revisão Final (20260314061304)'
+
+[READ] Listagem com ordenação e paginação simples
+- id=1505 | titulo='ORM - Banco de Dados' | criador='Prof. ORM'
+- id=1509 | titulo='ORM - Banco de Dados (20260314061016)' | criador='Prof. ORM'
+- id=1512 | titulo='ORM - Banco de Dados (20260314061304)' | criador='Prof. ORM'
+- id=1504 | titulo='ORM - Python Básico' | criador='Prof. ORM'
+- id=1508 | titulo='ORM - Python Básico (20260314061016)' | criador='Prof. ORM'
+- id=1511 | titulo='ORM - Python Básico (20260314061304)' | criador='Prof. ORM'
+- id=1513 | titulo='ORM - Revisão Final (20260314061304)' | criador='Prof. ORM'
+- id=3 | titulo='Geografia Geral' | criador='Prof. Carlos Silva'
+- id=2 | titulo='História do Brasil' | criador='Prof. Amanda Souza'
+- id=1 | titulo='Matemática Básica' | criador='Prof. Carlos Silva'
+
+[UPDATE] Atualizando 1 registro
+- Quiz id=1511 atualizado com nova descricao
+
+[DELETE] Removendo 1 registro
+- Quiz id=1513 removido
+
+[CONSULTA 1 - JOIN ORM] Quiz com nome do criador
+- Quiz='Geografia Geral' | Criador='Prof. Carlos Silva'
+- Quiz='História do Brasil' | Criador='Prof. Amanda Souza'
+- Quiz='Matemática Básica' | Criador='Prof. Carlos Silva'
+- Quiz='ORM - Banco de Dados' | Criador='Prof. ORM'
+- Quiz='ORM - Banco de Dados (20260314061016)' | Criador='Prof. ORM'
+- Quiz='ORM - Banco de Dados (20260314061304)' | Criador='Prof. ORM'
+- Quiz='ORM - Python Básico' | Criador='Prof. ORM'
+- Quiz='ORM - Python Básico (20260314061016)' | Criador='Prof. ORM'
+- Quiz='ORM - Python Básico (20260314061304)' | Criador='Prof. ORM'
+- Quiz='Quiz Extra 1' | Criador='Prof. Amanda Souza'
+
+[CONSULTA 2 - JOIN ORM] Tentativas do aluno e seus quizzes
+- Aluno='Aluno ORM' | Quiz='Matemática Básica' | Nota=8.50
+
+[CONSULTA 3 - AGREGAÇÃO] Top 20 quizzes por quantidade de tentativas
+- Quiz='Matemática Básica' | Tentativas=19
+- Quiz='Geografia Geral' | Tentativas=18
+- Quiz='História do Brasil' | Tentativas=18
+- Quiz='Quiz Extra 1' | Tentativas=17
+- Quiz='Quiz Extra 10' | Tentativas=17
+- Quiz='Quiz Extra 100' | Tentativas=17
+- Quiz='Quiz Extra 101' | Tentativas=17
+- Quiz='Quiz Extra 102' | Tentativas=17
+- Quiz='Quiz Extra 103' | Tentativas=17
+- Quiz='Quiz Extra 104' | Tentativas=17
+- Quiz='Quiz Extra 105' | Tentativas=17
+- Quiz='Quiz Extra 106' | Tentativas=17
+- Quiz='Quiz Extra 107' | Tentativas=17
+- Quiz='Quiz Extra 108' | Tentativas=17
+- Quiz='Quiz Extra 109' | Tentativas=17
+- Quiz='Quiz Extra 11' | Tentativas=17
+- Quiz='Quiz Extra 110' | Tentativas=17
+- Quiz='Quiz Extra 111' | Tentativas=17
+- Quiz='Quiz Extra 112' | Tentativas=17
+- Quiz='Quiz Extra 113' | Tentativas=17
+
+[CONSULTA 4 - FILTRO + ORDENAÇÃO] Top 10 tentativas com nota >= 7
+- Tentativa=13324 | Nota=10.00 | Data=2026-03-06
+- Tentativa=17284 | Nota=10.00 | Data=2026-03-06
+- Tentativa=5404 | Nota=10.00 | Data=2026-03-06
+- Tentativa=11344 | Nota=10.00 | Data=2026-03-06
+- Tentativa=15304 | Nota=10.00 | Data=2026-03-06
+- Tentativa=7384 | Nota=10.00 | Data=2026-03-06
+- Tentativa=1444 | Nota=10.00 | Data=2026-03-06
+- Tentativa=3424 | Nota=10.00 | Data=2026-03-06
+- Tentativa=9364 | Nota=10.00 | Data=2026-03-06
+- Tentativa=19264 | Nota=10.00 | Data=2026-03-06
